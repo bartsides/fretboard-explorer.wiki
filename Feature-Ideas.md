@@ -6,3 +6,4 @@
 * metronome
 * * sync with lighting notes on fretboard (practice mode)
 * tone generation
+* chord diagrams
