@@ -1,3 +1,6 @@
+* scale finder
+* * click frets to add notes and display matches below
+* * clicking a match highlights scale on fretboard
 * tuning options
 * * custom tunings
 * * tune current tuning up or down half steps
