@@ -4,5 +4,5 @@
 * * drop current tuning
 * circle of fifths
 * metronome
-* * sync with lighting notes on fretboard?
+* * sync with lighting notes on fretboard (practice mode)
 * tone generation
