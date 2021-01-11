@@ -10,7 +10,7 @@ New Feature Ideas:
 * * sync with lighting notes on fretboard (practice mode)
 * tone generation
 
-
+***
 
 Implemented:
 * scale finder
