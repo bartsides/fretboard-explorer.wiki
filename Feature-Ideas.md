@@ -9,6 +9,11 @@ New Feature Ideas:
 * metronome
 * * sync with lighting notes on fretboard (practice mode)
 * tone generation
+* * interval trainer - player 2 notes and guess interval
+* * guess the chord
+* * chord strum patterns
+* * * strum chord
+* * * strum each note and hold
 
 ***
 
